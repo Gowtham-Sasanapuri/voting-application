@@ -1,0 +1,48 @@
+table.result{
+    width: 50%;
+    border-collapse: collapse;
+    text-align: center;
+    font-size: 1.2rem;
+    margin-top: 1em;
+}
+
+table.result th, table.result td{
+    border: 1px solid #ccc;
+    padding: 0.5em 1em;
+    /* text-align: left; */
+}
+
+table.result th{
+    background-color: #0f52ba;
+    font-weight: bold;
+    color: white;
+}
+
+#liked{
+    font-size: 1.5rem;
+    margin-top: 1em;
+    color: #0f52ba;
+}
+
+#liked span{
+    font-weight: bold;
+    color: white;
+    background-color: #0f52ba;
+    padding: 0.3em 0.8em;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease;
+}
+
+#liked span:hover{
+    background-color: #0d3e8a;
+}
+
+.Polls{
+    margin-top: 2rem;
+}
+
+.body{
+    margin-bottom: 20px;
+    /* border:1px solid black; */
+}

@@ -1,0 +1,101 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.body{
+    width: 100vw;
+    /* height: 100vh; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* padding: 1em; */
+    /* justify-content: center; */
+}
+
+.header{
+    background-color: #0f52ba;
+    padding: 1rem;
+    border-bottom: 1px solid #dee2e6;
+    color: #efe9e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 15%;
+    width: 100%;
+    font-size: 2.5rem;
+    border-radius: 12px;
+}
+
+h1{
+    color: #0f52ba;
+    font-size: 3rem;
+    margin-top: 2rem;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 45%;
+    height: 300px;
+    border: 1px solid #0f52ba;
+    margin-top: 2rem;
+    background-color: #0f52ba;
+    border-radius: 12px;
+}
+
+form input[type="submit"]{
+    width: 80%;
+    padding: 0.5rem;
+    border-radius: 8px;
+    border: none;
+    font-size: 1.2rem;
+    font-weight: bolder;
+    color: #0f52ba;
+    background-color: #ffffff;
+    transition: all 0.3s ease-in-out;
+}
+
+#home_btn{
+    width: 20%;
+    padding: 0.5rem;
+    border-radius: 8px;
+    border: none;
+    font-size: 1.2rem;
+    font-weight: bolder;
+    color: #ffffff;
+    background-color: #0f52ba;
+    transition: all 0.3s ease-in-out;
+    margin-top: 2rem;
+    cursor: pointer;
+}
+
+form input[type = "submit"]:hover{
+    background-color: #0f52ba;
+    color: #ffffff;
+    cursor: pointer;
+    border: 2px solid #ffffff;
+    box-shadow: 2px 2px 8px 5px rgba(255, 255, 255, 0.2);
+}
+
+form input[type="text"],
+form input[type="password"]{
+    width: 55%;
+    padding: 0.5rem 0.5rem 0.5rem 1rem;
+    border-radius: 8px;
+    border: none;
+    font-size: 1.2rem;
+    /* margin-bottom: 1rem; */
+    color: #0f52ba;
+    background-color: #ffffff;
+}
+
+form label{
+    color: #efe9e0;
+    font-size: 1.5rem;
+    margin: 1rem 0;
+    font-weight: bolder;
+}

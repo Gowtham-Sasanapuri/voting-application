@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List of Questions</title>
+</head>
+
+<body>
+    <h1>list of Questions</h1>
+    <table>
+        <tr>
+            <th>Question id</th>
+            <th>question</th>
+        </tr>
+        {% for que in questions %}
+        <tr>
+            <td>{{que.id}}</td>
+            <td>{{que.question_text}}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <table>
+        <tr>
+            <th>question id</th>
+            <th>options</th>
+        </tr>
+        {% for opt in options %}
+        <tr>
+            <td>{{opt.question_id}}</td>
+            <td>{{opt.option}}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+
+</html>
